@@ -1,6 +1,6 @@
 # Situation 1
 ## Identification du problème
-Après avoir démarré les différents serveurs (dhcp:`dhcpd`, resolveur:`named -g`, SOA:`named -g`), ensuite, depuis le poste de direction, je `ping 1.1.1.1` et `ping www.google.com` sans problème mais `ping www.woodytoys.lab` et `ping mail.woodytoys.lab` affiche l'erreur **NAME OR SERVICE NOT KNOW**. Cela indique un problème possible dans la résolution DNS de la zone `woodytoys.lab` depuis le poste de direction.
+Après avoir démarré les différents serveurs (dhcp:`dhcpd`, resolveur:`named -g`, SOA:`named -g`), depuis le poste de direction, je `ping 1.1.1.1` et `ping www.google.com` sans problème mais `ping www.woodytoys.lab` et `ping mail.woodytoys.lab` affiche l'erreur **NAME OR SERVICE NOT KNOW**. Cela indique un problème possible dans la résolution DNS de la zone `woodytoys.lab` depuis le poste de direction.
 
 ![image](https://github.com/user-attachments/assets/a9964b6c-24bf-4096-972e-0fe52b06e770)
 
