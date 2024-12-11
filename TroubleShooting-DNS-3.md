@@ -20,7 +20,7 @@ log du resolveur
 
 ![image](https://github.com/user-attachments/assets/5c443e45-4b80-4333-89b1-9341dbb05287)
 
-- on peut voir **NETWORK UNREACHABLE RESOLVING** vers une adresse IPV6 d'un serveur root `2001:500:9f::42`, cela indique que la redirection du résolveur vers le SOA ne fonctionne pas, probablement dû à une mauvaise configuration de la zone.
+- on peut voir **NETWORK UNREACHABLE RESOLVING** vers `www.woodytoys.lab` en IPV4 (A) et IPV6 (AAAA), cela indique que la redirection du résolveur vers le SOA ne fonctionne pas, probablement dû à une mauvaise configuration de la zone.
 
 ## Description du problème
 La configuration de `named.conf` du résolveur est incomplète. Les zones du domaines `woodytoys.lab` ne sont pas définies. 
