@@ -1,3 +1,7 @@
+Vidéo d'explication
+
+https://ephec-my.sharepoint.com/:v:/g/personal/he202431_students_ephec_be/ETxEVJMuWOlGkI7ze4B8T9oBbZJevKuGPxuRdVT639DK6g?e=F2gpC7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+
 # Mon Expérience avec ChatGPT
 ## Introduction
 
