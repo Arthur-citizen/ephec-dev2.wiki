@@ -10,7 +10,8 @@ trace entre le switch et le résolveur.
 
 ![image](https://github.com/user-attachments/assets/ad9c860e-b85e-4301-b730-030141631c4c)
 
-- Requêtes DNS échouées: les adresses ip `192.168.0.10` et `192..168.0.2` envoient les requêtes pour résoudre `www.woodytoys.lab` et `mail.woodytoys.lab`. La réponse est **NO SUCH NAME**. Le DNS ne reconnaît pas ces domaines en IPV4 ou IPV6.
+- Requêtes DNS échouées: l'adresse ip `192.168.0.2` (le résolveur) envoient des requêtes pour résoudre `www.woodytoys.lab` et `mail.woodytoys.lab`à un serveur root `199.7.91.13`. Il est censé envoyé une requête au SOA.La réponse du serveur root est comme attendue **NO SUCH NAME**.
+
 
 - Manque de configuration des zones: Lors des tentatives de résolution, le serveur DNS semble rechercher les enregistrements en amont mais ne parvient pas à obtenir de réponse valide. Cela suggère que la zone woodytoys.lab n’est pas correctement configurée ou n’est pas accessible sur le serveur.
 
@@ -20,7 +21,7 @@ log du resolveur
 
 ![image](https://github.com/user-attachments/assets/5c443e45-4b80-4333-89b1-9341dbb05287)
 
-- on peut voir **NETWORK UNREACHABLE RESOLVING** vers `www.woodytoys.lab` en IPV4 (A) et IPV6 (AAAA), cela indique que la redirection du résolveur vers le SOA ne fonctionne pas, probablement dû à une mauvaise configuration de la zone.
+- on peut voir **NETWORK UNREACHABLE RESOLVING** vers `www.woodytoys.lab`
 
 ## Description du problème
 La configuration de `named.conf` du résolveur est incomplète. Les zones du domaines `woodytoys.lab` ne sont pas définies. 
