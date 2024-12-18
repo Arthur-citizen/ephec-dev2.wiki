@@ -1,6 +1,9 @@
-Vidéo d'explication
+### Vidéo d'explication
 
 https://ephec-my.sharepoint.com/:v:/g/personal/he202431_students_ephec_be/ETxEVJMuWOlGkI7ze4B8T9oBbZJevKuGPxuRdVT639DK6g?e=F2gpC7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+
+### Vidéo de la conversation avec chatgpt impossible de donner un lien directe
+https://ephec-my.sharepoint.com/:v:/g/personal/he202431_students_ephec_be/EQdJzOIq8CFCn95jWjmrhjMBrg5zYwY2v5_wVQZ0jbD68w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&email=v.vandenschrieck%40ephec.be&e=wdNLNC
 
 # Mon Expérience avec ChatGPT
 ## Introduction
