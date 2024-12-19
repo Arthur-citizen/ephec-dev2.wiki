@@ -52,6 +52,16 @@ Ces échanges marquent la fin propre de la session TCP.
 
 ---
 
+### **6. Protocole IMF utilisé**
+Le contenu de l’e-mail transmis utilise le format **IMF (Internet Message Format)**, défini par la norme RFC 5322. Ce format standardise la structure des e-mails, qui comprend :
+- **En-têtes :** Informations comme `From`, `To`, `Subject`, et autres métadonnées.
+- **Corps du message :** Le contenu principal de l’e-mail, qui peut inclure du texte brut ou formaté.
+
+Dans cette capture, le protocole SMTP est utilisé pour le transport de l’e-mail au format IMF, en respectant la structure définie par la norme.
+
+Le format **IMF** est équivalent à une lettre à l'intérieur de l'enveloppe d'une lettre, qui représente protocole **SMTP**.
+
+---
 ### **Observations spécifiques à l’image**
 1. **Authentification absente :** La capture ne montre pas de phase d’authentification explicite (comme `LOGIN` ou `AUTH`).
 2. **Transmission des données :** Les fragments du message sont visibles, ce qui montre une phase `DATA` bien documentée.
