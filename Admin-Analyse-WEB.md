@@ -56,3 +56,5 @@ Cette analyse met en lumière les différences majeures entre **HTTP/1.1** et **
 - HTTP/2, avec ses nouvelles fonctionnalités comme le multiplexage et la compression, rend les échanges plus efficaces.
 
 HTTP/2 est une avancée significative qui améliore la vitesse et la fluidité des communications sur le web.
+
+Fait avec l'aide de chatGPT
