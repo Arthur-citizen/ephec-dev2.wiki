@@ -42,7 +42,10 @@ Le contrôle de congestion vise à éviter la surcharge du réseau. TCP impléme
 
 Ces mécanismes travaillent de concert pour assurer une transmission fiable et efficace des données tout en s'adaptant aux conditions du réseau. TCP parvient ainsi à maintenir un équilibre entre performance et stabilité du réseau.
 
-Bibliographie:
+### Bibliographie:
 - https://cours.zaretti.be/courses/networking/bases-des-reseaux/lessons/le-protocole-tcp/
 - https://www.avast.com/fr-fr/c-what-is-tcp-ip
 - https://fr.wikipedia.org/wiki/Algorithme_TCP
+
+### Rapport utilisation de l'IA
+https://github.com/Arthur-citizen/ephec-dev2/wiki/comp-avancer-TCP-rapport-IA
