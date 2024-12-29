@@ -44,8 +44,11 @@ Ces mécanismes travaillent de concert pour assurer une transmission fiable et e
 
 ### Bibliographie:
 - https://cours.zaretti.be/courses/networking/bases-des-reseaux/lessons/le-protocole-tcp/
+- https://totozhang.github.io/2016-01-03-tcp-reliable-communication/
 - https://www.avast.com/fr-fr/c-what-is-tcp-ip
 - https://fr.wikipedia.org/wiki/Algorithme_TCP
+- https://en.wikipedia.org/wiki/Fast_retransmit
+- 
 
 ### Rapport utilisation de l'IA
 https://github.com/Arthur-citizen/ephec-dev2/wiki/comp-avancer-TCP-rapport-IA
