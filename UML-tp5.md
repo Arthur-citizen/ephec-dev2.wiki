@@ -5,7 +5,7 @@ La classe Email représente un message composé d’un titre et d’un texte, to
 
 Un Email peut comporter une liste de fichiers joints. Chaque fichier joint est représenté par la classe Fichier_joint, qui contient un nom, une taille et un chemin d’accès.
 
-La relation entre Email et Fichier_joint (je me suis trompé dans la classe UML) est une composition : un email peut posséder de zéro à plusieurs fichiers joints, qui dépendent directement de l'email.
+La relation entre Email et Fichier_joint est une composition : un email peut posséder de zéro à plusieurs fichiers joints, qui dépendent directement de l'email.
 
 ![classe_etude](https://github.com/user-attachments/assets/c738b961-68b3-4222-a90a-02d5ad95ea12)
 
